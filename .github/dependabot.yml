@@ -1,4 +1,15 @@
 updates:
+- package-ecosystem: bun
+  directory: /
+  schedule:
+    interval: weekly
+  groups:
+    bun-minor-patch:
+      patterns:
+      - "*"
+      update-types:
+      - minor
+      - patch
 - cooldown:
     default-days: 3
     exclude:
