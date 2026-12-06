@@ -32,7 +32,7 @@
   "license": "MIT",
   "publishConfig": { "access": "public" },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.6.11",
     "typescript": "^5.9.0"
   }
 }
