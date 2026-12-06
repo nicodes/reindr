@@ -200,6 +200,8 @@ test("host sidecar stays live with zero/custom canvases; tabs, drafts, automatic
   await f.edit(second.metadata.file, '<main id="restored">Second content</main><script>document.getElementById("restored").textContent = "Saved script ran"</script>')
   await f.restart()
   await page.goto((await f.env()).REINDR_UI_URL)
+  await page.locator('#main iframe:visible').waitFor()
+  await page.getByRole("tab", { name: "First", exact: true }).click()
   await page.frameLocator('iframe[title="First"]').getByText("First content").waitFor()
   await page.locator("#agent-history").getByText("History prompt").waitFor()
   assert.equal(await page.getByRole("button", { name: "Activate saved content" }).count(), 0)
