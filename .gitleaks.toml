@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Generated dependency, export, and local development directories"
+paths = ['''(^|/)(node_modules|dist|\.astro|\.artifacts)/''']

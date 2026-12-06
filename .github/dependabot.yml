@@ -1,0 +1,24 @@
+updates:
+- cooldown:
+    default-days: 3
+    exclude:
+    - nicodes/akros*
+  directories:
+  - /
+  - /.akros
+  groups:
+    actions-minor-patch:
+      exclude-patterns:
+      - nicodes/akros*
+      patterns:
+      - "*"
+      update-types:
+      - minor
+      - patch
+    akros:
+      patterns:
+      - nicodes/akros*
+  package-ecosystem: github-actions
+  schedule:
+    interval: daily
+version: 2
