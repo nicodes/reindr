@@ -22,10 +22,10 @@
   },
   "dependencies": {
     "@nicodes/reindr-core": "^0.0.2",
-    "@opencode-ai/plugin": "1.18.22"
+    "@opencode-ai/plugin": "1.19.6"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.3",
+    "@tailwindcss/cli": "^4.3.5",
     "@types/node": "^24.0.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.0"

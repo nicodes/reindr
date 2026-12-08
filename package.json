@@ -21,15 +21,15 @@
     "check": "python3 scripts/prepare-runtime.py && npm run typecheck && npm test && npm run pack:check"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.3",
-    "@modelcontextprotocol/sdk": "1.30.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "@types/node": "^24.0.0",
-    "@types/ws": "^8.18.1",
+    "@types/ws": "^8.18.2",
     "esbuild": "^0.28.2",
-    "playwright-core": "^1.55.0",
+    "playwright-core": "^1.65.2",
     "tailwindcss": "^4.3.3",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   }
 }
