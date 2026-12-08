@@ -29,7 +29,7 @@
     "playwright-core": "^1.55.0",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.20.0",
-    "typescript": "^5.9.0",
+    "typescript": "^7.0.2",
     "ws": "^8.18.0"
   }
 }
